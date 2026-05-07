@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Написати у Viber — Сімба</title>
+  <meta http-equiv="refresh" content="1;url=viber://add?number=380639396999">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;700;900&display=swap" rel="stylesheet">
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    :root { --teal: #2FA7A0; --teal-dark: #217a74; --bg: #0d1f1e; --card: #132a28; --text: #e8f5f4; --muted: #7ab8b4; }
+    body { min-height: 100svh; display: flex; align-items: center; justify-content: center; background: var(--bg); font-family: 'Nunito', sans-serif; color: var(--text); overflow: hidden; }
+    body::before, body::after { content: ''; position: fixed; border-radius: 50%; filter: blur(80px); opacity: 0.18; pointer-events: none; }
+    body::before { width: 420px; height: 420px; background: var(--teal); top: -100px; left: -100px; }
+    body::after { width: 300px; height: 300px; background: var(--teal); bottom: -80px; right: -60px; }
+    .card { background: var(--card); border: 1px solid rgba(47,167,160,0.2); border-radius: 28px; padding: 48px 40px 40px; max-width: 360px; width: calc(100% - 32px); text-align: center; box-shadow: 0 24px 64px rgba(0,0,0,0.5); animation: fadeUp 0.6s ease both; }
+    @keyframes fadeUp { from { opacity: 0; transform: translateY(24px); } to { opacity: 1; transform: translateY(0); } }
+    .viber-icon { width: 72px; height: 72px; margin: 0 auto 20px; background: linear-gradient(135deg, #7360f2, #9b59b6); border-radius: 22px; display: flex; align-items: center; justify-content: center; box-shadow: 0 8px 24px rgba(115,96,242,0.4); animation: pulse 2s ease-in-out infinite; }
+    @keyframes pulse { 0%, 100% { box-shadow: 0 8px 24px rgba(115,96,242,0.4); } 50% { box-shadow: 0 8px 36px rgba(115,96,242,0.7); } }
+    .viber-icon svg { width: 40px; height: 40px; fill: #fff; }
+    h1 { font-size: 1.5rem; font-weight: 900; color: var(--text); margin-bottom: 8px; letter-spacing: -0.3px; }
+    .brand { color: var(--teal); }
+    p { font-size: 0.95rem; color: var(--muted); line-height: 1.6; margin-bottom: 32px; }
+    .progress-wrap { background: rgba(47,167,160,0.12); border-radius: 99px; height: 6px; overflow: hidden; margin-bottom: 28px; }
+    .progress-bar { height: 100%; background: var(--teal); border-radius: 99px; animation: fill 1.5s linear forwards; }
+    @keyframes fill { from { width: 0%; } to { width: 100%; } }
+    .btn { display: inline-block; background: linear-gradient(135deg, #7360f2, #9b59b6); color: #fff; font-family: 'Nunito', sans-serif; font-weight: 800; font-size: 1rem; text-decoration: none; padding: 14px 32px; border-radius: 14px; border: none; cursor: pointer; width: 100%; transition: opacity 0.2s, transform 0.15s; box-shadow: 0 6px 20px rgba(115,96,242,0.35); }
+    .btn:hover { opacity: 0.88; transform: translateY(-1px); }
+    .btn:active { transform: scale(0.97); }
+    .footer-note { margin-top: 20px; font-size: 0.78rem; color: rgba(122,184,180,0.5); }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <div class="viber-icon">
+      <svg viewBox="0 0 32 32" xmlns="http://www.w3.org/2000/svg">
+        <path d="M16 2C8.268 2 2 7.82 2 15c0 3.9 1.72 7.42 4.5 9.9V28l3.56-1.96A14.8 14.8 0 0016 27c7.732 0 14-5.82 14-12S23.732 2 16 2zm1.3 16.52l-3.3-3.52-6.44 3.52 7.1-7.54 3.38 3.52 6.36-3.52-7.1 7.54z"/>
+      </svg>
+    </div>
+    <h1>Написати у <span class="brand">Viber</span></h1>
+    <p>Відкриваємо чат із <strong>Сімба 🐾</strong><br>Зачекайте секунду…</p>
+    <div class="progress-wrap"><div class="progress-bar"></div></div>
+    <a class="btn" href="viber://add?number=380639396999">Відкрити Viber зараз</a>
+    <p class="footer-note">Якщо Viber не відкрився — натисніть кнопку вище</p>
+  </div>
+  <script>
+    setTimeout(function() { window.location.href = 'viber://add?number=380639396999'; }, 1500);
+  </script>
+</body>
+</html>
